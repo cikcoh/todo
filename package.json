@@ -1,0 +1,36 @@
+{
+  "name": "todo-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "axios": "^1.12.2",
+    "axios-retry": "^4.5.0",
+    "dayjs": "^1.11.18",
+    "lodash": "^4.17.21",
+    "mitt": "^3.0.1",
+    "pinia": "^3.0.3",
+    "sass": "^1.93.2",
+    "sass-loader": "^16.0.5",
+    "vite-plugin-vuetify": "^2.1.2",
+    "vue": "^3.5.22",
+    "vue-router": "^4.6.0",
+    "vuetify": "^3.10.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.14",
+    "@types/lodash": "^4.17.20",
+    "@types/node": "^24.6.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7",
+    "vue-tsc": "^3.1.0"
+  }
+}
